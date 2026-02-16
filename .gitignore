@@ -1,0 +1,131 @@
+##################################################
+# 🐍 PYTHON CACHE & COMPILED FILES
+##################################################
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+##################################################
+# 💻 VIRTUAL ENVIRONMENTS (VERY IMPORTANT)
+##################################################
+venv/
+deepenv/
+techenv/
+ENV/
+.venv/
+virtualenv/
+smartenv/
+cv_env/
+
+##################################################
+# 🔐 ENV VARIABLES / EMAIL PASSWORDS / API KEYS
+##################################################
+.env
+.env.*
+credentials.json
+secrets.json
+config.json
+
+##################################################
+# 🤖 AI / ML MODELS (OpenCV / YOLO / DeepFace)
+##################################################
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.tflite
+*.onnx
+*.engine
+*.ckpt
+*.weights
+*.pt
+*.pth
+
+# model folders
+models/
+weights/
+checkpoints/
+runs/
+detections/
+
+##################################################
+# 🎥 MEDIA FILES (VIDEOS / IMAGES / AUDIO)
+##################################################
+# Test videos (used in invisible cloak etc)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Test images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# Camera captured frames
+captured/
+frames/
+output/
+results/
+
+##################################################
+# 📊 DATASETS
+##################################################
+dataset/
+datasets/
+data/
+training_data/
+
+##################################################
+# 📧 EMAIL ATTACHMENTS / GENERATED FILES
+##################################################
+emails/
+attachments/
+*.pdf
+
+##################################################
+# 🧾 LOGS & TEMP FILES
+##################################################
+*.log
+logs/
+tmp/
+temp/
+cache/
+
+##################################################
+# 📓 JUPYTER NOTEBOOK CACHE
+##################################################
+.ipynb_checkpoints/
+
+##################################################
+# 🗄️ LOCAL DATABASE FILES
+##################################################
+*.db
+*.sqlite3
+
+##################################################
+# 🖥️ OS FILES
+##################################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##################################################
+# 💻 IDE SETTINGS
+##################################################
+.vscode/
+.idea/
+*.code-workspace
+
+##################################################
+# 📦 PYTHON BUILD FILES
+##################################################
+build/
+dist/
+*.egg-info/
+.eggs/
